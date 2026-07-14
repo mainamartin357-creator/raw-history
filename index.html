@@ -340,5 +340,50 @@
     </footer>
 
     <script src="js/script.js"></script>
+    <!-- Tip/Support Button -->
+    <button class="tip-button" onclick="openDonationModal()">
+        <i class="fas fa-heart"></i> Support Raw History
+    </button>
+
+    <!-- Donation Modal -->
+    <div class="modal-overlay" id="donationModal">
+        <div class="donation-modal">
+            <button class="modal-close" onclick="closeDonationModal()">&times;</button>
+            <h2>Support Raw History</h2>
+            <p>Independent journalism powered by readers like you. Choose your preferred method:</p>
+            
+            <div class="payment-options">
+                <!-- M-Pesa -->
+                <div class="payment-method">
+                    <div class="payment-icon">📱</div>
+                    <h3>M-Pesa (Kenya)</h3>
+                    <p style="color: var(--text-secondary); font-size: 13px;">Send to:</p>
+                    <div class="payment-detail" id="mpesa-number">+254 700 000 000</div>
+                    <p style="color: var(--text-secondary); font-size: 12px; margin-top: 3px;">Name: Your Name</p>
+                    <button class="copy-btn" onclick="copyToClipboard('+254 700 000 000', this)">Copy Number</button>
+                    <span class="copied-message">Copied!</span>
+                </div>
+
+                <!-- PayPal -->
+                <div class="payment-method">
+                    <div class="payment-icon">💳</div>
+                    <h3>PayPal</h3>
+                    <div class="payment-detail" id="paypal-email">your-email@example.com</div>
+                    <button class="copy-btn" onclick="copyToClipboard('your-email@example.com', this)">Copy Email</button>
+                    <span class="copied-message">Copied!</span>
+                </div>
+
+                <!-- Binance/ Crypto -->
+                <div class="payment-method">
+                    <div class="payment-icon">₿</div>
+                    <h3>Crypto (USDT / BTC)</h3>
+                    <p style="color: var(--text-secondary); font-size: 12px;">Binance ID:</p>
+                    <div class="payment-detail" id="binance-id">123456789</div>
+                    <button class="copy-btn" onclick="copyToClipboard('123456789', this)">Copy ID</button>
+                    <span class="copied-message">Copied!</span>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

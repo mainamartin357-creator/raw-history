@@ -59,3 +59,53 @@ document.addEventListener('DOMContentLoaded', function() {
 window.addEventListener('error', function(e) {
     console.error('Error:', e.message);
 });
+// Donation Modal Functions
+function openDonationModal() {
+    const modal = document.getElementById('donationModal');
+    if (modal) {
+        modal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeDonationModal() {
+    const modal = document.getElementById('donationModal');
+    if (modal) {
+        modal.classList.remove('show');
+        document.body.style.overflow = '';
+    }
+}
+
+// Close modal when clicking outside
+document.addEventListener('click', function(e) {
+    const modal = document.getElementById('donationModal');
+    if (e.target === modal) {
+        closeDonationModal();
+    }
+});
+
+// Close modal with Escape key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeDonationModal();
+    }
+});
+
+// Copy to clipboard
+function copyToClipboard(text, button) {
+    navigator.clipboard.writeText(text).then(() => {
+        const message = button.nextElementSibling;
+        if (message) {
+            message.classList.add('show');
+            button.textContent = 'Copied!';
+            button.style.background = '#27ae60';
+            setTimeout(() => {
+                message.classList.remove('show');
+                button.textContent = 'Copy';
+                button.style.background = '';
+            }, 2000);
+        }
+    }).catch(err => {
+        console.error('Failed to copy:', err);
+    });
+}
