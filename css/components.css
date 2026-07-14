@@ -1,0 +1,304 @@
+/* Raw History - Components */
+
+/* Timeline Component */
+.timeline-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--blood-red);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+    padding-left: 25px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -26px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background: var(--blood-red);
+    border: 3px solid var(--bg-dark);
+    border-radius: 50%;
+}
+
+.timeline-date {
+    font-size: 11px;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.timeline-item h3 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    color: var(--text-heading);
+    margin-bottom: 5px;
+}
+
+.timeline-item p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Fact Box */
+.fact-box {
+    background: #000;
+    border: 1px solid var(--gold);
+    padding: 25px;
+    margin: 20px 0;
+    position: relative;
+}
+
+.fact-box::before {
+    content: 'RAW FACT';
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    background: var(--blood-red);
+    padding: 3px 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.fact-box p {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    color: var(--gold);
+    line-height: 1.6;
+}
+
+/* Stat Counter Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    text-align: center;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.stat-card:hover {
+    border-color: var(--blood-red);
+}
+
+.stat-number {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--blood-red);
+    display: block;
+}
+
+.stat-label {
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* Tags */
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: #000;
+    border: 1px solid #333;
+    padding: 6px 14px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tag:hover {
+    border-color: var(--blood-red);
+    color: var(--blood-red);
+}
+
+/* Newsletter */
+.newsletter-section {
+    background: #000;
+    border-top: 3px solid var(--blood-red);
+    border-bottom: 3px solid var(--blood-red);
+    padding: 60px 0;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.newsletter-section h2 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    color: var(--text-heading);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.newsletter-section p {
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 14px 18px;
+    border: 1px solid #333;
+    background: #111;
+    color: #fff;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    border-color: var(--blood-red);
+}
+
+.newsletter-form button {
+    padding: 14px 30px;
+    background: var(--blood-red);
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: background 0.3s;
+}
+
+.newsletter-form button:hover {
+    background: var(--blood-red-hover);
+}
+
+/* Ad Space */
+.ad-space {
+    background: #111;
+    border: 1px dashed #333;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ad-space span {
+    color: var(--text-secondary);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* Footer */
+.footer {
+    background: #000;
+    padding: 50px 0 0;
+    border-top: 3px solid var(--blood-red);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-section h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--text-heading);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footer-section h3 span {
+    color: var(--blood-red);
+}
+
+.footer-section h4 {
+    font-family: var(--font-heading);
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: var(--text-secondary);
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--blood-red);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #1a1a1a;
+    color: var(--text-secondary);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-bottom a {
+    color: var(--gold);
+}

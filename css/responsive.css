@@ -1,0 +1,159 @@
+/* Raw History - Responsive */
+
+@media (max-width: 1024px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-main {
+        height: 380px;
+    }
+    
+    .hero-sidebar {
+        flex-direction: row;
+    }
+    
+    .hero-side-item {
+        flex: 1;
+        height: 180px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .content-with-sidebar {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+    
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+    
+    .main-nav ul {
+        flex-wrap: wrap;
+    }
+    
+    .main-nav ul li a {
+        padding: 12px 15px;
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+    
+    .hero-main {
+        height: 300px;
+    }
+    
+    .hero-overlay h2 {
+        font-size: 22px;
+    }
+    
+    .hero-sidebar {
+        flex-direction: column;
+    }
+    
+    .hero-side-item {
+        height: 150px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .article-item {
+        flex-direction: column;
+    }
+    
+    .article-item img {
+        width: 100%;
+        height: 200px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .stat-number {
+        font-size: 28px;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .top-bar .container {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .logo {
+        font-size: 26px;
+    }
+    
+    .hero-main {
+        height: 220px;
+    }
+    
+    .hero-overlay {
+        padding: 20px 15px;
+    }
+    
+    .hero-overlay h2 {
+        font-size: 18px;
+    }
+    
+    .hero-overlay p {
+        font-size: 12px;
+        display: none;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    
+    .stat-card {
+        padding: 15px;
+    }
+    
+    .stat-number {
+        font-size: 24px;
+    }
+    
+    .section-header h2 {
+        font-size: 18px;
+    }
+    
+    .timeline {
+        padding-left: 20px;
+    }
+}

@@ -1,0 +1,124 @@
+/* Raw History - Header Styles */
+
+/* Top Bar */
+.top-bar {
+    background: #000;
+    padding: 8px 0;
+    font-size: 12px;
+    border-bottom: 1px solid #222;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.date-display {
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.top-bar-links a {
+    color: var(--text-secondary);
+    margin-left: 20px;
+    font-size: 11px;
+    transition: color 0.3s;
+}
+
+.top-bar-links a:hover {
+    color: var(--blood-red);
+}
+
+/* Main Header */
+.header {
+    background: var(--bg-header);
+    padding: 30px 0;
+    border-bottom: 3px solid var(--blood-red);
+    position: relative;
+}
+
+.header::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--gold);
+}
+
+.logo-section {
+    text-align: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 54px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    color: var(--text-heading);
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: var(--blood-red);
+}
+
+.tagline {
+    color: var(--gold);
+    font-size: 14px;
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: var(--font-heading);
+}
+
+/* Navigation */
+.main-nav {
+    background: #000;
+    border-bottom: 2px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+.main-nav ul li a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 18px 25px;
+    display: block;
+    transition: all 0.3s;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+    color: var(--text-heading);
+    background: rgba(139, 0, 0, 0.1);
+    border-bottom-color: var(--blood-red);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 24px;
+    cursor: pointer;
+    padding: 15px;
+}0
